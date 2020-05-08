@@ -4,6 +4,6 @@
 * Link Prediction Using Supervised Learning (https://www.researchgate.net/publication/277289291_Link_Prediction_Using_Supervised_Learning)
 * A supervised learning approach to link prediction in Twitter (https://link.springer.com/article/10.1007/s13278-016-0333-1)
 * Neural networks for link prediction in realistic biomedical graphs: a multi-dimensional evaluation of graph embedding-based approaches (https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-018-2163-9)
-* prediction.pdf as an example of link prediction project proposal (very similar to our topic)
-* 12.pdf slides from professor (12th week)
+* prediction.pdf as an example of link prediction project proposal (very similar to our topic) and final report simon_janezic.pdf (reports ina 16:17)
+* 12.pdf slides from the professor (12th week)
 * we have to cite authors of the facebook100 dataset (Social Structure of Facebook Networks)
