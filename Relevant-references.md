@@ -1,4 +1,9 @@
+* Link Prediction in Social Networks: the State-of-the-Art (https://arxiv.org/pdf/1411.5118.pdf)
+* Network Representation Learning for Link Prediction: Are we improving upon simple heuristics (https://arxiv.org/pdf/2002.11522.pdf)
+* node2vec: Scalable Feature Learning for Networks (https://cs.stanford.edu/~jure/pubs/node2vec-kdd16.pdf)
 * Link Prediction Using Supervised Learning (https://www.researchgate.net/publication/277289291_Link_Prediction_Using_Supervised_Learning)
 * A supervised learning approach to link prediction in Twitter (https://link.springer.com/article/10.1007/s13278-016-0333-1)
+* Neural networks for link prediction in realistic biomedical graphs: a multi-dimensional evaluation of graph embedding-based approaches (https://bmcbioinformatics.biomedcentral.com/track/pdf/10.1186/s12859-018-2163-9)
 * prediction.pdf as an example of link prediction project proposal (very similar to our topic)
-* We have to cite authors of the facebook100 dataset
+* 12.pdf slides from professor (12th week)
+* we have to cite authors of the facebook100 dataset (Social Structure of Facebook Networks)
